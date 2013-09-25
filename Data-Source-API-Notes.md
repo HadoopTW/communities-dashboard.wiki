@@ -4,6 +4,7 @@
 
 # Meetup
 
+* [Meetup API Documents](http://www.meetup.com/meetup_api/)
 * [Testing Meetup APIs - Meetup API Console](http://www.meetup.com/meetup_api/console/)
 
 # Google+
