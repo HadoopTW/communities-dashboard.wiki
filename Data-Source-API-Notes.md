@@ -1,6 +1,7 @@
 # Facebook
 
 * [Testing Facebook APIs - Facebok Graph explorer](https://developers.facebook.com/tools/explorer/)
+* [Facebook4J - A most easily usable Facebook API wrapper in Java.](http://facebook4j.org/en/index.html)
 
 # Meetup
 
