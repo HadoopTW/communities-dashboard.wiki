@@ -11,3 +11,7 @@
 # Google+
 
 * [Google+ API (Official website)] (https://developers.google.com/+/api/)
+
+# LinkedIn
+
+* [LinkedIn REST API](https://developer.linkedin.com/docs/rest-api)
