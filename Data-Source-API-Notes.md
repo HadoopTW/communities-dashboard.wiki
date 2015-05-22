@@ -15,3 +15,4 @@
 # LinkedIn
 
 * [LinkedIn REST API](https://developer.linkedin.com/docs/rest-api)
+* http://www.programmableweb.com/api/linkedin
