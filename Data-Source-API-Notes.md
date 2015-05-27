@@ -10,6 +10,9 @@
 
 * [Meetup API Documents](http://www.meetup.com/meetup_api/)
 * [Testing Meetup APIs - Meetup API Console](http://www.meetup.com/meetup_api/console/)
+* Referece: 
+  * [Tutorial: Using Python and R to pull and analyze Meetup.com API data](http://trendct.org/2015/04/03/using-python-and-r-to-pull-and-analyze-meetup-com-api-data/)
+  * [Using Meetup data to explore the UK digital tech landscape](http://www.nesta.org.uk/blog/using-meetup-data-explore-uk-digital-tech-landscape)
 
 # Google+
 
