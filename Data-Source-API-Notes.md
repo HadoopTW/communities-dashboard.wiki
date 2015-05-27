@@ -3,14 +3,15 @@
 * [Testing Facebook APIs - Facebok Graph explorer](https://developers.facebook.com/tools/explorer/)
 * [Facebook4J - A most easily usable Facebook API wrapper in Java.](http://facebook4j.org/en/index.html)
 * [Facebook Graph API — getting access tokens](https://benbiddington.wordpress.com/2010/04/23/facebook-graph-api-getting-access-tokens/)
-* **Good Start** - [**Mining the Social Web, 2nd Edition**](http://nbviewer.ipython.org/github/chdoig/Mining-the-Social-Web-2nd-Edition/blob/master/ipynb/Chapter%202%20-%20Mining%20Facebook.ipynb)
 * [Facebook SDK for Python](https://facebook-sdk.readthedocs.org/en/latest/)
+* Reference Code:
+  * **Good Start** - [**Mining the Social Web, 2nd Edition**](http://nbviewer.ipython.org/github/chdoig/Mining-the-Social-Web-2nd-Edition/blob/master/ipynb/Chapter%202%20-%20Mining%20Facebook.ipynb)
 
 # Meetup
 
 * [Meetup API Documents](http://www.meetup.com/meetup_api/)
 * [Testing Meetup APIs - Meetup API Console](http://www.meetup.com/meetup_api/console/)
-* Referece: 
+* Referece Code: 
   * [Tutorial: Using Python and R to pull and analyze Meetup.com API data](http://trendct.org/2015/04/03/using-python-and-r-to-pull-and-analyze-meetup-com-api-data/)
   * [Using Meetup data to explore the UK digital tech landscape](http://www.nesta.org.uk/blog/using-meetup-data-explore-uk-digital-tech-landscape)
 
