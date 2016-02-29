@@ -26,8 +26,14 @@
 * [LinkedIn REST API](https://developer.linkedin.com/docs/rest-api)
 * http://www.programmableweb.com/api/linkedin
 
-# Google Group
-## 下載 Google Group 討論區的參考實作
+# Github
 
-* https://github.com/icy/google-group-crawler
-* https://github.com/henryk/gggd
+* [GitHub API](https://developer.github.com/v3/)
+* Reference Implementation
+    * http://app.trendingdevs.com/developers/jazzwang
+
+# Google Group
+
+* Reference Code -- 下載 Google Group 討論區的參考實作
+    * https://github.com/icy/google-group-crawler
+    * https://github.com/henryk/gggd
