@@ -7,7 +7,7 @@
 * Reference Code:
   * **Good Start** - [**Mining the Social Web, 2nd Edition**](http://nbviewer.ipython.org/github/chdoig/Mining-the-Social-Web-2nd-Edition/blob/master/ipynb/Chapter%202%20-%20Mining%20Facebook.ipynb)
 
-* [Python Example - http://www.thetaranights.com/mining-facebook-mining-the-social-web-using-python/] 
+* [Python Example](http://www.thetaranights.com/mining-facebook-mining-the-social-web-using-python/)
 
 # Meetup
 
@@ -25,3 +25,9 @@
 
 * [LinkedIn REST API](https://developer.linkedin.com/docs/rest-api)
 * http://www.programmableweb.com/api/linkedin
+
+# Google Group
+## 下載 Google Group 討論區的參考實作
+
+* https://github.com/icy/google-group-crawler
+* https://github.com/henryk/gggd
