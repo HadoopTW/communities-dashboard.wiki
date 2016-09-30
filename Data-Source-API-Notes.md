@@ -24,6 +24,10 @@
 
 * [LinkedIn REST API](https://developer.linkedin.com/docs/rest-api)
 * http://www.programmableweb.com/api/linkedin
+* 認證方式 - OAuth2 - https://developer.linkedin.com/docs/oauth2
+* SDK
+    * JavaScript - https://developer.linkedin.com/docs/getting-started-js-sdk
+    * Android - https://developer.linkedin.com/docs/android-sdk
 
 # Github
 
