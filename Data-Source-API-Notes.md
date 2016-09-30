@@ -25,9 +25,12 @@
 * [LinkedIn REST API](https://developer.linkedin.com/docs/rest-api)
 * http://www.programmableweb.com/api/linkedin
 * 認證方式 - OAuth2 - https://developer.linkedin.com/docs/oauth2
-* SDK
+* 官方 SDK
     * JavaScript - https://developer.linkedin.com/docs/getting-started-js-sdk
     * Android - https://developer.linkedin.com/docs/android-sdk
+* Python 介面
+    * https://github.com/ozgur/python-linkedin - [說明文件](http://ozgur.github.io/python-linkedin/) - [pip 安裝](https://pypi.python.org/pypi/python-linkedin)
+    * http://mattsnider.com/a-python-json-client-for-the-linkedin-api/ - [GitHub 原始碼](https://github.com/mattsnider/LinkedIn-API-JSON-Client)
 
 # Github
 
