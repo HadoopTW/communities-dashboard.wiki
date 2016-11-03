@@ -29,7 +29,10 @@
     * JavaScript - https://developer.linkedin.com/docs/getting-started-js-sdk
     * Android - https://developer.linkedin.com/docs/android-sdk
 * Python 介面
-    * https://github.com/ozgur/python-linkedin - [說明文件](http://ozgur.github.io/python-linkedin/) - [pip 安裝](https://pypi.python.org/pypi/python-linkedin)
+    * [建議使用] https://github.com/ozgur/python-linkedin
+        - [說明文件](http://ozgur.github.io/python-linkedin/)
+        - [pip 安裝](https://pypi.python.org/pypi/python-linkedin)
+        - http://stackoverflow.com/questions/31481272/python-linkedin-api-how-do-i-use-it
     * http://mattsnider.com/a-python-json-client-for-the-linkedin-api/ - [GitHub 原始碼](https://github.com/mattsnider/LinkedIn-API-JSON-Client)
 
 # Github
@@ -43,3 +46,8 @@
 * Reference Code -- 下載 Google Group 討論區的參考實作
     * https://github.com/icy/google-group-crawler
     * https://github.com/henryk/gggd
+
+# Twitter
+
+* Reference
+    * https://www.linkedin.com/pulse/popularity-ranking-analysis-twitter-streaming-api-python-khan
