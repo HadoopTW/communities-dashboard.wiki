@@ -34,6 +34,8 @@
         - [pip 安裝](https://pypi.python.org/pypi/python-linkedin)
         - http://stackoverflow.com/questions/31481272/python-linkedin-api-how-do-i-use-it
     * http://mattsnider.com/a-python-json-client-for-the-linkedin-api/ - [GitHub 原始碼](https://github.com/mattsnider/LinkedIn-API-JSON-Client)
+* 自 2015-05-12 起，LinkedIn 將開發者的 API 權限做了大幅度的限縮，因此很多舊的 Python 函式庫都不能用了 :(
+    * https://developer.linkedin.com/blog/posts/2015/developer-program-changes
 
 # Github
 
